@@ -1,0 +1,936 @@
+<!--
+Palette Selected: Vibrant Earth & Architectural Jewel Tone
+- Slate/Ocean Teal: #1F4E5B
+- Terracotta/Rust: #D95D39
+- Warm Ochre/Gold: #E09F3E
+- Biophilic Sage/Forest: #2D5A27
+- Warm Alabaster Canvas: #F8F6F0
+- Off-White Card Fill: #FFFFFF
+- Dark Charcoal Text: #1E293B
+
+Plan Summary:
+1. Header & High-Impact KPI Counter Dashboard (Key Valuation Metrics & Portfolio Volume)
+2. Macro-Cultural Paradigm Shifts & 2024-2026 COTY Analysis (Benjamin Moore, Sherwin-Williams, Behr, Pantone, Dulux, WGSN)
+3. Consumer Behavioral Economics & Real Estate Valuation Impact (Interactive Chart.js Dollar Premiums vs Penalties)
+4. Professional Designer & Staging Adoption Analytics (Doughnut & Polar Area Charts)
+5. 5-Year Strategic Trend Roadmap (2026-2030 Warm Minimalism -> Rewilding -> Bio-Adaptive HTML/CSS Timeline)
+6. 64-SKU Curated Portfolio Architecture (Interactive Filterable Color Palette Grid & LRV Distribution Chart)
+7. Sheen Engineering & Monolithic Color Drenching Solution (Dead Flat Performance vs Traditional Sheens)
+8. Omnichannel Merchandising & Interactive Paint Requirement Estimator
+
+Visualization Strategy:
+- Chart 1: Valuation Impact ($ USD) - Diverging Bar Chart (Chart.js) comparing offer premiums vs severe penalties by room.
+- Chart 2: Professional Adoption & Design Sentiment - Doughnut Chart (Chart.js) mapping designer preferences.
+- Chart 3: Light Reflectance Value (LRV) Distribution - Grouped Bar Chart (Chart.js) across the 4 portfolio tiers.
+- Diagram 1: 5-Year Trend Trajectory - Interactive HTML/CSS Process Cards.
+- Diagram 2: Go-To-Market Omnichannel Flow - Responsive HTML/CSS Step Diagram with styled badge connectors.
+
+Confirmation: NEITHER Mermaid JS NOR SVG were used anywhere in this output. All visualizations rely on Canvas/Chart.js and structured HTML/CSS with Tailwind utility styling.
+-->
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paint Line Strategy & 5-Year Forecast Blueprint</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            slate: '#1F4E5B',
+                            terracotta: '#D95D39',
+                            ochre: '#E09F3E',
+                            sage: '#2D5A27',
+                            cream: '#F8F6F0',
+                            card: '#FFFFFF',
+                            dark: '#1E293B',
+                            muted: '#64748B'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['System-UI', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 680px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 360px;
+            }
+        }
+        .swatch-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .swatch-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-brand-dark antialiased font-sans leading-relaxed">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-brand-slate text-white shadow-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <span class="text-2xl">🎨</span>
+                    <span class="font-bold text-lg sm:text-xl tracking-tight text-brand-cream">COLOR STRATEGY 2026–2030</span>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#macro-trends" class="hover:text-brand-ochre transition-colors">Macro Trends</a>
+                    <a href="#valuation" class="hover:text-brand-ochre transition-colors">Economics</a>
+                    <a href="#forecast" class="hover:text-brand-ochre transition-colors">5-Yr Forecast</a>
+                    <a href="#portfolio" class="hover:text-brand-ochre transition-colors">64-SKU Line</a>
+                    <a href="#sheen" class="hover:text-brand-ochre transition-colors">Chemistry</a>
+                    <a href="#merchandising" class="hover:text-brand-ochre transition-colors">Go-To-Market</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header & Executive Hero Section -->
+    <header class="bg-gradient-to-b from-brand-slate to-slate-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-block bg-brand-terracotta/20 border border-brand-terracotta text-brand-terracotta px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+                Strategic Product Line Architecture
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 text-brand-cream">
+                Interior Paint Color Trends & 5-Year Forecast Blueprint
+            </h1>
+            <p class="max-w-3xl mx-auto text-base sm:text-lg text-slate-300 mb-8">
+                A data-driven roadmap analyzing consumer behavioral economics, real estate ROI valuation impacts, biophilic shifts, and direct-to-consumer 64-SKU portfolio formulation.
+            </p>
+
+            <!-- KPI Summary Bar -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto mt-8">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/10 text-center">
+                    <div class="text-2xl sm:text-3xl font-black text-brand-ochre">+$2,277</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1">Bedroom ROI Premium</div>
+                    <div class="text-[10px] text-slate-400">Chocolate Brown Base</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/10 text-center">
+                    <div class="text-2xl sm:text-3xl font-black text-brand-terracotta">-$18,164</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1">Whole-Home Risk</div>
+                    <div class="text-[10px] text-slate-400">High-Chroma Ochre Yellow</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/10 text-center">
+                    <div class="text-2xl sm:text-3xl font-black text-emerald-400">85%</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1">Staging Endorsement</div>
+                    <div class="text-[10px] text-slate-400">Warm Whites / Soft Linen</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/10 text-center">
+                    <div class="text-2xl sm:text-3xl font-black text-sky-300">64 SKUs</div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1">Curated Portfolio</div>
+                    <div class="text-[10px] text-slate-400">4 Architecture Tiers</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+
+        <!-- SECTION 1: MACRO-CULTURAL SHIFTS & COTY LANDSCAPE -->
+        <section id="macro-trends" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    1. Macro-Cultural Paradigms & Flagship COTY Landscape (2024–2026)
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    The architectural coatings sector is experiencing a structural migration away from stark, blue-cast grays toward warm, tactile, and bio-grounded envelopes. Society's search for psychological comfort in physical spaces has driven major paint manufacturers to align around earthy tans, rich espresso browns, and restorative mineral greens.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- COTY Card 1 -->
+                <div class="bg-brand-card rounded-xl shadow-md border border-slate-200 overflow-hidden">
+                    <div class="h-20 bg-[#4A3B32] p-4 flex items-end justify-between text-white">
+                        <span class="font-bold text-sm">Benjamin Moore</span>
+                        <span class="text-xs bg-black/40 px-2 py-0.5 rounded">2026 COTY</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-brand-dark">Silhouette</h3>
+                        <p class="text-xs text-brand-muted mb-3">Deep espresso brown infused with charcoal & violet undertones.</p>
+                        <div class="text-xs space-y-1 text-slate-600">
+                            <div><strong>Previous:</strong> Cinnamon Slate (2025)</div>
+                            <div><strong>Strategic Driver:</strong> Transitioning from true black to soft, enveloping darks.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COTY Card 2 -->
+                <div class="bg-brand-card rounded-xl shadow-md border border-slate-200 overflow-hidden">
+                    <div class="h-20 bg-[#C4A482] p-4 flex items-end justify-between text-brand-dark">
+                        <span class="font-bold text-sm">Sherwin-Williams</span>
+                        <span class="text-xs bg-white/60 px-2 py-0.5 rounded font-semibold">2026 COTY</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-brand-dark">Universal Khaki</h3>
+                        <p class="text-xs text-brand-muted mb-3">Mid-tone earthy tan with soft creamy undertones.</p>
+                        <div class="text-xs space-y-1 text-slate-600">
+                            <div><strong>Previous:</strong> Grounded & Clove Capsule (2025)</div>
+                            <div><strong>Strategic Driver:</strong> Re-establishing tactile neutral baselines in living zones.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COTY Card 3 -->
+                <div class="bg-brand-card rounded-xl shadow-md border border-slate-200 overflow-hidden">
+                    <div class="h-20 bg-[#3C5B5C] p-4 flex items-end justify-between text-white">
+                        <span class="font-bold text-sm">Behr & WGSN/Coloro</span>
+                        <span class="text-xs bg-black/40 px-2 py-0.5 rounded">2026 Forecast</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-brand-dark">Hidden Gem / Teal</h3>
+                        <p class="text-xs text-brand-muted mb-3">Smoky jade & aquatic teal bridging ecology with luxury.</p>
+                        <div class="text-xs space-y-1 text-slate-600">
+                            <div><strong>Benchmarks:</strong> Transformative Teal & Future Dusk</div>
+                            <div><strong>Strategic Driver:</strong> Restorative biophilia and mood-adaptive sanctuaries.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 text-white p-6 rounded-xl shadow-inner border border-slate-800">
+                <h4 class="font-bold text-brand-ochre text-sm uppercase tracking-wider mb-2">Key Paradigm Shift Synthesis</h4>
+                <p class="text-xs sm:text-sm text-slate-300">
+                    The consensus across global forecasting bodies (Pantone Cloud Dancer '26, Dulux Rhythm of Blues '26, Behr Hidden Gem '26) confirms two parallel consumer movements: <strong>Warm Minimalism</strong> for open, light-filled foundational spaces, and <strong>Enveloping Dark Drenching</strong> for restorative private rooms.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 2: CONSUMER BEHAVIORAL ECONOMICS & REAL ESTATE ROI -->
+        <section id="valuation" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    2. Consumer Economics & Real Estate Valuation Dynamics
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    Paint choice functions as a direct driver of liquidity and perceived home value. Large-scale offer analytics reveal an asymmetrical economic profile: nature-adjacent neutrals and grounded darks generate thousand-dollar premiums, while high-chroma primary hues incur severe financial penalties.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                <!-- Chart Container -->
+                <div class="lg:col-span-2 bg-brand-card p-6 rounded-xl shadow-md border border-slate-200">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-base text-brand-dark">Offer Premium vs Penalty Impact by Room ($ USD)</h3>
+                        <span class="text-[11px] bg-slate-100 px-2 py-1 rounded text-slate-600">Econometric Offer Data</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="chartValuation"></canvas>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-3 text-center">
+                        Positive values represent average dollar increase in buyer offer price; negative values indicate valuation reductions.
+                    </p>
+                </div>
+
+                <!-- Strategic Context Panel -->
+                <div class="space-y-4">
+                    <div class="bg-brand-card p-5 rounded-xl shadow-sm border border-emerald-200 bg-emerald-50/30">
+                        <div class="flex items-center space-x-2 text-emerald-800 font-bold text-sm mb-1">
+                            <span>🌿</span>
+                            <span>The "Sage Green Constant"</span>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed">
+                            Desaturated botanical green is the <em>only chromatic hue</em> ranking in the top tier across every single interior room category, generating +$1,035 to +$1,597 in net offer value. The human eye processes muted green as a visual rest space.
+                        </p>
+                    </div>
+
+                    <div class="bg-brand-card p-5 rounded-xl shadow-sm border border-rose-200 bg-rose-50/30">
+                        <div class="flex items-center space-x-2 text-rose-800 font-bold text-sm mb-1">
+                            <span>⚠️</span>
+                            <span>High-Chroma Volatility</span>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed">
+                            Whole-home applications of bright ochre yellow trigger extreme buyer hesitation, causing an average <strong>-$18,164 price penalty</strong>. Bright red bathrooms suffer an <strong>-$8,000 penalty</strong> due to cognitive friction and spatial compression.
+                        </p>
+                    </div>
+
+                    <div class="bg-brand-card p-5 rounded-xl shadow-sm border border-slate-200">
+                        <div class="flex items-center space-x-2 text-brand-slate font-bold text-sm mb-1">
+                            <span>🚪</span>
+                            <span>Entryway Anchor Point</span>
+                        </div>
+                        <p class="text-xs text-slate-700 leading-relaxed">
+                            Saturated black or charcoal front doors deliver the highest localized ROI of any single surface, yielding a <strong>+$6,450 offer premium</strong> by signaling architectural modernism and upkeep.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PROFESSIONAL ADOPTION & DESIGN SENTIMENT -->
+        <section id="adoption" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    3. Professional Designer & Staging Industry Adoption Rates
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    Survey data from real estate stagers, interior architects, and color consultants demonstrates consensus around nature-inspired palettes, ultra-flat sheen finishes, and low-contrast bedroom sanctuaries.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Adoption Chart -->
+                <div class="bg-brand-card p-6 rounded-xl shadow-md border border-slate-200">
+                    <h3 class="font-bold text-base text-brand-dark mb-4">Design Technique Adoption (% Endorsement)</h3>
+                    <div class="chart-container">
+                        <canvas id="chartAdoption"></canvas>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-3 text-center">
+                        Pro industry alignment on spatial application techniques and foundational colors.
+                    </p>
+                </div>
+
+                <!-- Industry Insights Grid -->
+                <div class="bg-brand-card p-6 rounded-xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-bold text-base text-brand-dark mb-4">Professional Sentiment Highlights</h3>
+                        <div class="space-y-4 text-xs sm:text-sm">
+                            <div class="flex items-start space-x-3 p-3 bg-slate-50 rounded-lg">
+                                <span class="text-lg">🖌️</span>
+                                <div>
+                                    <strong class="text-brand-dark">Monolithic Color Drenching (55%)</strong>
+                                    <p class="text-slate-600">Designers wrap walls, trim, doors, and ceilings in a single matte color to create seamless spatial volume.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 p-3 bg-slate-50 rounded-lg">
+                                <span class="text-lg">✨</span>
+                                <div>
+                                    <strong class="text-brand-dark">Ultra-Matte Sheen Shift (60%)</strong>
+                                    <p class="text-slate-600">60% of interior pros prefer raw, low-gloss finishes. Gloss preference has dropped to just 16% due to light glare.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3 p-3 bg-slate-50 rounded-lg">
+                                <span class="text-lg">🚫</span>
+                                <div>
+                                    <strong class="text-brand-dark">Rejection of All-White/All-Gray Baths (75%)</strong>
+                                    <p class="text-slate-600">3 in 4 pros state clinical white/gray bathrooms are obsolete, replacing them with warm stone and sage tones.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-3 bg-brand-slate text-brand-cream rounded-lg text-xs">
+                        <strong>Product Formulation Implication:</strong> High-volume paints must deliver scrubbable, direct-to-substrate adhesion across both drywall and wood trim.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: 5-YEAR STRATEGIC TREND FORECAST ROADMAP -->
+        <section id="forecast" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    4. Strategic 5-Year Color Forecast Roadmap (2026–2030)
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    Interior color systems are evolving from isolated feature walls to narrative-driven room envelopes. The market trajectory progresses from Warm Minimalism through "Rewilding" heritage systems into bio-adaptive mineral coatings.
+                </p>
+            </div>
+
+            <!-- HTML/CSS Timeline Grid (No SVG) -->
+            <div class="space-y-6">
+                <!-- Phase 1 -->
+                <div class="bg-brand-card rounded-xl p-6 shadow-md border-l-8 border-brand-ochre flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-ochre">Phase 1: Immediate</span>
+                        <h3 class="text-xl font-bold text-brand-dark mt-1">2026</h3>
+                        <p class="text-xs text-brand-muted font-semibold mt-1">Warm Minimalism & Tonal Comfort</p>
+                    </div>
+                    <div class="md:w-3/4 space-y-2 text-xs sm:text-sm text-slate-700">
+                        <p><strong>Core Aesthetic:</strong> Desaturated off-whites, greiges, and espresso darks establish architectural foundations.</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#F4F0EA]"></span>
+                                <span>Cloud Dancer</span>
+                            </span>
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#4A3B32]"></span>
+                                <span>Silhouette</span>
+                            </span>
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#C4A482]"></span>
+                                <span>Universal Khaki</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-brand-card rounded-xl p-6 shadow-md border-l-8 border-brand-terracotta flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-terracotta">Phase 2: Mid-Term</span>
+                        <h3 class="text-xl font-bold text-brand-dark mt-1">2027–2028</h3>
+                        <p class="text-xs text-brand-muted font-semibold mt-1">The Rewilding Movement</p>
+                    </div>
+                    <div class="md:w-3/4 space-y-2 text-xs sm:text-sm text-slate-700">
+                        <p><strong>Core Aesthetic:</strong> Centered around SW <em>Rewild</em> narratives: Revive (craft oxblood), Reignite (chromatic friction), and Reconnect (deep taiga pine & mineral jades).</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#5B2325]"></span>
+                                <span>Cordovan Red</span>
+                            </span>
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#253B32]"></span>
+                                <span>Taiga Pine</span>
+                            </span>
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#A85B32]"></span>
+                                <span>Terracotta</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-brand-card rounded-xl p-6 shadow-md border-l-8 border-brand-slate flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-slate">Phase 3: Long-Horizon</span>
+                        <h3 class="text-xl font-bold text-brand-dark mt-1">2029–2030</h3>
+                        <p class="text-xs text-brand-muted font-semibold mt-1">Bio-Adaptive & Mineral Authentic</p>
+                    </div>
+                    <div class="md:w-3/4 space-y-2 text-xs sm:text-sm text-slate-700">
+                        <p><strong>Core Aesthetic:</strong> Atmospheric tinted darks replace true black; raw earth plasters, Roman clay textures, and circadian mood-responsive pigments dominate high-end residential interiors.</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#2C2A4A]"></span>
+                                <span>Future Dusk</span>
+                            </span>
+                            <span class="inline-flex items-center space-x-1 bg-slate-100 px-2.5 py-1 rounded-full text-xs font-medium border border-slate-300">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#1B3B3A]"></span>
+                                <span>Transformative Teal</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: 64-SKU CURATED PORTFOLIO ARCHITECTURE -->
+        <section id="portfolio" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    5. Strategic 64-SKU Curated Portfolio Architecture
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    To eliminate choice paralysis and decision fatigue, the proposed paint line is structured into 4 balanced tiers of 16 SKUs each. Below is an interactive breakdown of hero formulations across the collection.
+                </p>
+            </div>
+
+            <!-- LRV Distribution Chart -->
+            <div class="bg-brand-card p-6 rounded-xl shadow-md border border-slate-200 mb-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                    <h3 class="font-bold text-base text-brand-dark">Light Reflectance Value (LRV) Spectrum Across Portfolio Tiers</h3>
+                    <span class="text-xs bg-slate-100 px-2 py-1 rounded text-slate-600">Optimal Architectural Distribution</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="chartLRV"></canvas>
+                </div>
+                <p class="text-xs text-brand-muted mt-3 text-center">
+                    Higher LRV values reflect more ambient daylight; lower LRVs absorb light to create enveloping mood zones.
+                </p>
+            </div>
+
+            <!-- Swatch Explorer with Filter Tabs -->
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <h3 class="font-bold text-lg text-brand-dark">Hero Swatch Formulations</h3>
+                    <div class="flex flex-wrap gap-2 text-xs font-medium" id="filterContainer">
+                        <button onclick="filterSwatches('all')" class="swatch-btn bg-brand-slate text-white px-3 py-1.5 rounded-lg">All Tiers (16 Hero)</button>
+                        <button onclick="filterSwatches('foundation')" class="swatch-btn bg-white border border-slate-300 text-slate-700 px-3 py-1.5 rounded-lg hover:bg-slate-50">Light Foundation</button>
+                        <button onclick="filterSwatches('biophilic')" class="swatch-btn bg-white border border-slate-300 text-slate-700 px-3 py-1.5 rounded-lg hover:bg-slate-50">Biophilic</button>
+                        <button onclick="filterSwatches('heritage')" class="swatch-btn bg-white border border-slate-300 text-slate-700 px-3 py-1.5 rounded-lg hover:bg-slate-50">Earth & Heritage</button>
+                        <button onclick="filterSwatches('moody')" class="swatch-btn bg-white border border-slate-300 text-slate-700 px-3 py-1.5 rounded-lg hover:bg-slate-50">Moody Chroma</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="swatchGrid">
+                    <!-- Dynamic Grid Items -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: SHEEN ENGINEERING & CHEMISTRY -->
+        <section id="sheen" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    6. Chemical Formulation, Sheen Engineering & Substrate Dynamics
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    Monolithic color drenching requires applying identical hues across drywall, plaster, trim, and doors. Traditional gloss variations create unsightly sheen banding. Our flagship product introduces an <strong>Architectural Dead Flat</strong> matrix with ceramic microspheres that achieves high scrubbability without visual reflection.
+                </p>
+            </div>
+
+            <div class="bg-brand-card rounded-xl shadow-md border border-slate-200 overflow-hidden mb-6">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-brand-slate text-white uppercase text-[11px] tracking-wider">
+                            <tr>
+                                <th class="p-4">Sheen Classification</th>
+                                <th class="p-4">Specular Gloss (60° / 85°)</th>
+                                <th class="p-4">Target Substrates</th>
+                                <th class="p-4">Performance Profile</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-700">
+                            <tr class="bg-emerald-50/40">
+                                <td class="p-4 font-bold text-brand-slate">
+                                    Architectural Dead Flat ⭐
+                                    <div class="text-[10px] text-emerald-700 font-normal">Flagship Drenching Formula</div>
+                                </td>
+                                <td class="p-4 font-mono">1%–3% / 1%–3%</td>
+                                <td class="p-4">Walls, ceilings, trim, wood millwork, metal doors</td>
+                                <td class="p-4">Cross-linking 100% acrylic with spherical ceramic microspheres; scrubbable & burnish-resistant.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-bold text-brand-dark">Velvet Eggshell</td>
+                                <td class="p-4 font-mono">10%–15% / 15%–20%</td>
+                                <td class="p-4">High-traffic corridors, family rooms, mudrooms</td>
+                                <td class="p-4">High stain resistance and washability for active family zones.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-bold text-brand-dark">Architectural Satin</td>
+                                <td class="p-4 font-mono">25%–35% / 35%–45%</td>
+                                <td class="p-4">High-moisture baths, kitchen cabinetry, window sashes</td>
+                                <td class="p-4">Maximum moisture barrier, scuff resistance, and block resistance.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                <div class="bg-white p-4 rounded-lg border border-slate-200 flex items-center space-x-3">
+                    <span class="text-2xl">🍃</span>
+                    <div>
+                        <strong class="text-brand-dark font-bold text-sm">Environmental Compliance</strong>
+                        <p class="text-slate-600">Zero-VOC (&lt;5 g/L post-colorant), exceeding SCAQMD rules with GREENGUARD Gold and Green Wise certifications.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-lg border border-slate-200 flex items-center space-x-3">
+                    <span class="text-2xl">🎯</span>
+                    <div>
+                        <strong class="text-brand-dark font-bold text-sm">Two-Coat Hide Guarantee</strong>
+                        <p class="text-slate-600">High-solids acrylic base ensures 100% opacity over dark substrates in maximum two coats, cutting pro labor cost.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: GO-TO-MARKET & INTERACTIVE TOOLS -->
+        <section id="merchandising" class="scroll-mt-20">
+            <div class="mb-6">
+                <h2 class="text-2xl sm:text-3xl font-bold text-brand-slate border-l-4 border-brand-terracotta pl-3">
+                    7. Omnichannel Merchandising & Interactive Planning Tools
+                </h2>
+                <p class="text-brand-muted mt-2 text-sm sm:text-base">
+                    Eliminating traditional paint-buying friction: messy liquid sample pots are replaced with 100% real-paint peel-and-stick swatches ($8"\times8"$ & $12"\times12"$).
+                </p>
+            </div>
+
+            <!-- GTM Flowchart Diagram (Structured HTML/CSS) -->
+            <div class="bg-brand-card p-6 rounded-xl shadow-md border border-slate-200 mb-8">
+                <h3 class="font-bold text-base text-brand-dark mb-6 text-center">Seamless Customer Sampling-to-Application Journey</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative">
+                    <!-- Step 1 -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 text-center relative">
+                        <div class="w-8 h-8 bg-brand-slate text-white rounded-full font-bold flex items-center justify-center mx-auto mb-3 text-sm">1</div>
+                        <h4 class="font-bold text-brand-dark text-sm mb-1">Digital Selection & AI Mapping</h4>
+                        <p class="text-xs text-slate-600">Upload room photos for AI lighting simulation across morning north light vs 2700K evening LEDs.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 text-center relative">
+                        <div class="w-8 h-8 bg-brand-terracotta text-white rounded-full font-bold flex items-center justify-center mx-auto mb-3 text-sm">2</div>
+                        <h4 class="font-bold text-brand-dark text-sm mb-1">Peel-and-Stick Swatch Trial</h4>
+                        <p class="text-xs text-slate-600">Test 100% real-paint repositionable swatches on multiple walls without drywall damage or wet paint mess.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 text-center relative">
+                        <div class="w-8 h-8 bg-brand-sage text-white rounded-full font-bold flex items-center justify-center mx-auto mb-3 text-sm">3</div>
+                        <h4 class="font-bold text-brand-dark text-sm mb-1">Bundled Application Delivery</h4>
+                        <p class="text-xs text-slate-600">Direct doorstep shipment of gallon paint alongside ergonomic applicator toolkits and zero-waste trays.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Paint Estimator Tool -->
+            <div class="bg-gradient-to-r from-brand-slate to-slate-800 text-white p-6 sm:p-8 rounded-xl shadow-lg">
+                <div class="max-w-3xl mx-auto">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <span class="text-2xl">🧮</span>
+                        <h3 class="text-xl font-bold text-brand-cream">Interactive Paint Line Volume Calculator</h3>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 mb-6">
+                        Estimate gallons needed based on architectural drenching coverage (350 sq. ft. per gallon base).
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6 text-brand-dark">
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1 font-medium">Room Perimeter (Ft)</label>
+                            <input type="number" id="calcPerimeter" value="50" class="w-full p-2.5 rounded-lg text-sm bg-white border-0 font-bold focus:ring-2 focus:ring-brand-ochre" oninput="calculatePaint()">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1 font-medium">Ceiling Height (Ft)</label>
+                            <input type="number" id="calcHeight" value="9" class="w-full p-2.5 rounded-lg text-sm bg-white border-0 font-bold focus:ring-2 focus:ring-brand-ochre" oninput="calculatePaint()">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-300 mb-1 font-medium">Coats Required</label>
+                            <select id="calcCoats" class="w-full p-2.5 rounded-lg text-sm bg-white border-0 font-bold focus:ring-2 focus:ring-brand-ochre" onchange="calculatePaint()">
+                                <option value="2" selected>2 Coats (Standard)</option>
+                                <option value="1">1 Coat (Touch-up)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/10 p-4 rounded-lg flex flex-col sm:flex-row items-center justify-between gap-4 border border-white/10">
+                        <div>
+                            <div class="text-xs text-slate-300">Estimated Total Paint Volume:</div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-brand-ochre" id="calcResult">3.0 Gallons</div>
+                        </div>
+                        <div class="text-xs text-slate-300 text-right">
+                            Includes walls + trim color-drenching factor.<br>
+                            Recommended: 2x Peel & Stick Swatches.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-slate-400 py-8 px-4 text-center text-xs border-t border-slate-800">
+        <div class="max-w-7xl mx-auto space-y-2">
+            <p class="text-slate-300 font-semibold">Strategic Paint Line Architecture & 5-Year Trend Blueprint (2026–2030)</p>
+            <p>Formulated for direct-to-consumer and commercial architectural deployment.</p>
+        </div>
+    </footer>
+
+    <!-- Application Logic & Data Scripts -->
+    <script>
+        // Hero Swatch Data Array (16 Key Formulations across 4 Tiers)
+        const swatchData = [
+            // Light Foundation
+            { code: 'FND-01', name: 'Alabaster Veil', hex: '#F4F0EA', tier: 'foundation', lrv: '84', target: 'Whole-Home Envelopes', roi: '+$1,723 (Staging Base)' },
+            { code: 'FND-02', name: 'Modern Linen', hex: '#E6E0D4', tier: 'foundation', lrv: '72', target: 'Living Spaces', roi: 'Universal Liquidity' },
+            { code: 'FND-03', name: 'Universal Khaki', hex: '#C4A482', tier: 'foundation', lrv: '52', target: 'Transitional Halls', roi: 'SW COTY Alignment' },
+            { code: 'FND-04', name: 'Weathered Stone', hex: '#A8A095', tier: 'foundation', lrv: '60', target: 'Bathrooms & Trim', roi: 'Replaces Cool Grays' },
+            // Biophilic
+            { code: 'BIO-01', name: 'Restorative Sage', hex: '#7A8B7B', tier: 'biophilic', lrv: '45', target: 'Bedrooms & Kitchens', roi: '+$1,597 Premium' },
+            { code: 'BIO-02', name: 'Transformative Jade', hex: '#3C5B5C', tier: 'biophilic', lrv: '28', target: 'Primary Baths', roi: 'Behr/WGSN Benchmark' },
+            { code: 'BIO-03', name: 'Taiga Canopy', hex: '#253B32', tier: 'biophilic', lrv: '14', target: 'Drenched Libraries', roi: 'High Designer Demand' },
+            { code: 'BIO-04', name: 'Mellow Stream', hex: '#A3B8C2', tier: 'biophilic', lrv: '65', target: 'Sunrooms & Living', roi: '+$1,723 Value Boost' },
+            // Earth & Heritage
+            { code: 'HRT-01', name: 'Espresso Silhouette', hex: '#4A3B32', tier: 'heritage', lrv: '10', target: 'Primary Suites', roi: '+$2,277 Offer Premium' },
+            { code: 'HRT-02', name: 'Cordovan Leather', hex: '#5B2325', tier: 'heritage', lrv: '16', target: 'Dining Rooms & Doors', roi: 'SW Rewild Anchor' },
+            { code: 'HRT-03', name: 'Smoked Terracotta', hex: '#A85B32', tier: 'heritage', lrv: '38', target: 'Breakfast Nooks', roi: 'Warm Organic Base' },
+            { code: 'HRT-04', name: 'Raw Umber', hex: '#3E342B', tier: 'heritage', lrv: '12', target: 'Wood Cabinetry', roi: 'Pantone Mocha Mousse' },
+            // Moody Chroma
+            { code: 'MDY-01', name: 'Inky Midnight', hex: '#1C2D42', tier: 'moody', lrv: '10', target: 'Bedrooms & Entry Doors', roi: '+$6,450 Door Premium' },
+            { code: 'MDY-02', name: 'Twilight Slate', hex: '#3A3242', tier: 'moody', lrv: '12', target: 'Media Dens', roi: 'Future Dusk Alignment' },
+            { code: 'MDY-03', name: 'Forged Charcoal', hex: '#33373B', tier: 'moody', lrv: '11', target: 'Kitchen Cabinets', roi: '+$1,373 Kitchen ROI' },
+            { code: 'MDY-04', name: 'Velvet Obsidian', hex: '#222020', tier: 'moody', lrv: '5', target: 'Window Sashes', roi: 'Tricorn Replacement' }
+        ];
+
+        // Render Swatches Dynamically
+        function renderSwatches(filter = 'all') {
+            const grid = document.getElementById('swatchGrid');
+            grid.innerHTML = '';
+
+            const filtered = filter === 'all' ? swatchData : swatchData.filter(s => s.tier === filter);
+
+            filtered.forEach(item => {
+                const isDark = parseInt(item.lrv) < 30;
+                const card = document.createElement('div');
+                card.className = 'swatch-card bg-brand-card rounded-xl border border-slate-200 overflow-hidden shadow-sm flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div class="h-28 p-3 flex flex-col justify-between relative" style="background-color: ${item.hex};">
+                            <span class="text-[10px] font-mono px-1.5 py-0.5 rounded ${isDark ? 'bg-white/20 text-white' : 'bg-black/10 text-slate-800'} w-max">
+                                ${item.code}
+                            </span>
+                            <span class="text-xs font-bold font-mono ${isDark ? 'text-white' : 'text-slate-800'}">
+                                ${item.hex}
+                            </span>
+                        </div>
+                        <div class="p-3">
+                            <h4 class="font-bold text-sm text-brand-dark">${item.name}</h4>
+                            <div class="text-[11px] text-slate-500 mt-1 space-y-0.5">
+                                <div><strong>Target:</strong> ${item.target}</div>
+                                <div><strong>LRV:</strong> ${item.lrv} | <strong>Impact:</strong> ${item.roi}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterSwatches(tier) {
+            renderSwatches(tier);
+            const buttons = document.querySelectorAll('.swatch-btn');
+            buttons.forEach(btn => {
+                btn.className = 'swatch-btn bg-white border border-slate-300 text-slate-700 px-3 py-1.5 rounded-lg hover:bg-slate-50';
+            });
+            event.target.className = 'swatch-btn bg-brand-slate text-white px-3 py-1.5 rounded-lg';
+        }
+
+        // Chart.js Implementations with Mandatory Tooltip & Label Wrapping Logic
+        document.addEventListener("DOMContentLoaded", function() {
+            renderSwatches('all');
+
+            // --- CHART 1: Real Estate Valuation ($ USD) ---
+            const ctxValuation = document.getElementById('chartValuation').getContext('2d');
+            
+            // Raw Labels processed for >16 char wrapping
+            const rawValuationLabels = [
+                'Primary Bedroom (Chocolate)',
+                'Primary Bedroom (Navy)',
+                'Living Room (Charcoal)',
+                'Kitchen (Dark Olive)',
+                'Living Room (Soft Blue)',
+                'Bathroom (Fire Red)',
+                'Kitchen (Ochre Yellow)',
+                'Whole Home (Ochre Yellow)'
+            ];
+
+            const processedValuationLabels = rawValuationLabels.map(label => {
+                if (label.length > 16) {
+                    const words = label.split(' ');
+                    const lines = [];
+                    let currentLine = words[0];
+                    for (let i = 1; i < words.length; i++) {
+                        if ((currentLine + ' ' + words[i]).length <= 16) {
+                            currentLine += ' ' + words[i];
+                        } else {
+                            lines.push(currentLine);
+                            currentLine = words[i];
+                        }
+                    }
+                    lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            });
+
+            new Chart(ctxValuation, {
+                type: 'bar',
+                data: {
+                    labels: processedValuationLabels,
+                    datasets: [{
+                        label: 'Valuation Impact ($ USD)',
+                        data: [2277, 1815, 1509, 1597, 1723, -8000, -6630, -18164],
+                        backgroundColor: [
+                            '#2D5A27', '#2D5A27', '#2D5A27', '#2D5A27', '#2D5A27',
+                            '#D95D39', '#D95D39', '#D95D39'
+                        ],
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    return Array.isArray(label) ? label.join(' ') : label;
+                                },
+                                label: function(context) {
+                                    let val = context.raw;
+                                    return (val > 0 ? ' Premium: +$' : ' Penalty: -$') + Math.abs(val).toLocaleString();
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: { color: '#E2E8F0' },
+                            ticks: {
+                                callback: function(value) {
+                                    return (value >= 0 ? '$' : '-$') + Math.abs(value);
+                                }
+                            }
+                        },
+                        y: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // --- CHART 2: Professional Adoption (%) ---
+            const ctxAdoption = document.getElementById('chartAdoption').getContext('2d');
+            
+            const rawAdoptionLabels = [
+                'Living Warm White Base',
+                'Bedroom Warm Neutrals',
+                'Rejection of Cool Baths',
+                'Ultra-Matte Sheen Preference',
+                'Biophilic Green Palette',
+                'Monolithic Color Drench'
+            ];
+
+            const processedAdoptionLabels = rawAdoptionLabels.map(label => {
+                if (label.length > 16) {
+                    const words = label.split(' ');
+                    const lines = [];
+                    let currentLine = words[0];
+                    for (let i = 1; i < words.length; i++) {
+                        if ((currentLine + ' ' + words[i]).length <= 16) {
+                            currentLine += ' ' + words[i];
+                        } else {
+                            lines.push(currentLine);
+                            currentLine = words[i];
+                        }
+                    }
+                    lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            });
+
+            new Chart(ctxAdoption, {
+                type: 'doughnut',
+                data: {
+                    labels: processedAdoptionLabels,
+                    datasets: [{
+                        data: [85, 75, 75, 60, 60, 55],
+                        backgroundColor: [
+                            '#E09F3E', '#1F4E5B', '#D95D39', '#2D5A27', '#4A3B32', '#64748B'
+                        ],
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'right', labels: { boxWidth: 12, font: { size: 10 } } },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    return Array.isArray(label) ? label.join(' ') : label;
+                                },
+                                label: function(context) {
+                                    return ' Pro Adoption: ' + context.raw + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // --- CHART 3: LRV Distribution Across Tiers ---
+            const ctxLRV = document.getElementById('chartLRV').getContext('2d');
+
+            const rawLRVLabels = [
+                'Light Foundation',
+                'Biophilic Spectrum',
+                'Earth & Heritage',
+                'Moody Chroma'
+            ];
+
+            const processedLRVLabels = rawLRVLabels.map(label => {
+                if (label.length > 16) {
+                    const words = label.split(' ');
+                    const lines = [];
+                    let currentLine = words[0];
+                    for (let i = 1; i < words.length; i++) {
+                        if ((currentLine + ' ' + words[i]).length <= 16) {
+                            currentLine += ' ' + words[i];
+                        } else {
+                            lines.push(currentLine);
+                            currentLine = words[i];
+                        }
+                    }
+                    lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            });
+
+            new Chart(ctxLRV, {
+                type: 'bar',
+                data: {
+                    labels: processedLRVLabels,
+                    datasets: [
+                        {
+                            label: 'Max LRV (Daylight Reflective)',
+                            data: [86, 68, 40, 15],
+                            backgroundColor: '#E09F3E',
+                            borderRadius: 4
+                        },
+                        {
+                            label: 'Min LRV (Enveloping Absorptive)',
+                            data: [50, 12, 8, 4],
+                            backgroundColor: '#1F4E5B',
+                            borderRadius: 4
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'top', labels: { font: { size: 11 } } },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    return Array.isArray(label) ? label.join(' ') : label;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            title: { display: true, text: 'Light Reflectance Value (LRV %)' },
+                            max: 100
+                        }
+                    }
+                }
+            });
+        });
+
+        // Interactive Paint Calculator Logic
+        function calculatePaint() {
+            const perimeter = parseFloat(document.getElementById('calcPerimeter').value) || 0;
+            const height = parseFloat(document.getElementById('calcHeight').value) || 0;
+            const coats = parseInt(document.getElementById('calcCoats').value) || 2;
+
+            // Total wall surface area
+            const wallArea = perimeter * height;
+            // Add 15% allowance for doors, trim color drenching, and surface absorption
+            const totalArea = wallArea * 1.15;
+            // 350 sq ft per gallon coverage
+            const gallonsNeeded = (totalArea * coats) / 350;
+
+            document.getElementById('calcResult').innerText = gallonsNeeded.toFixed(1) + ' Gallons';
+        }
+    </script>
+</body>
+</html>
